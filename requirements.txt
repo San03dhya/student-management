@@ -1,0 +1,3 @@
+Set-Content requirements.txt "Django"
+Add-Content requirements.txt "gunicorn"
+Add-Content requirements.txt "whitenoise"
